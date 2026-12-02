@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "a980b969cf7c26b183b3e1f1303ba237535c4c3e87be6820b5b5e3d4b0b144d6",
+  "titulo": "Self-hosted software development factory",
+  "slug": "self-hosted-software-development-factory",
+  "repo": "https://github.com/lexfinnexus/self-hosted-software-development-factory",
+  "fecha": "2026-12-02T12:39:28.479051+00:00",
+  "archivos": {
+    "README.md": "a31af541d6b1492e0ca7358f91aa664af2e07e583dcd3255ffbebf7a4ac9ae25",
+    "INFORME_PRELIMINAR.md": "2d02a6add42494bf116d465abded98baaa8a9148aa27d4031fc80736593c7cd9",
+    "INFORME_LEGAL.md": "883521f95bea0054ecff20622e35abd45abc21e7f12d0c480226203349f34d55",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "c7b551e53cb6cb97fee218ee6af5467bba644401e27054f48187f2ab83be44ec"
+  }
+}
